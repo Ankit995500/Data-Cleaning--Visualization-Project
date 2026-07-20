@@ -1,0 +1,12 @@
+ID,Gender,StudyHours,Attendance,Marks
+1,Male,5.0,90,85.0
+2,Female,6.0,95,91.0
+3,Male,4.0,80,70.0
+4,Female,7.0,96,95.0
+5,Male,,85,75.0
+6,Female,8.0,98,98.0
+7,Male,3.0,75,60.0
+8,Female,6.0,92,88.0
+9,Male,5.0,89,
+10,Female,7.0,94,93.0
+10,Female,7.0,94,93.0
